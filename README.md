@@ -20,7 +20,7 @@ I care about design systems (CSS tokens, `clamp()`-based fluid type), WCAG acces
 
 | Project | What it is | Links |
 |---|---|---|
-| **Sinostar** | Corporate eco-friendly gifting site with GSAP animations | [Live](https://sinostar.at/) · [Code](https://github.com/OlgaBorodchak/sinostar-vite) |
+| **Sinostar** | Corporate eco-friendly gifting site with GSAP animations | [Live](https://sinostar.at/) · [Code](https://github.com/OlgaBorodchak/sinostar) |
 | **GoPablo** | Renovation company website (Vite, Netlify) | [Preview](https://gopablo-renovation.netlify.app/) · [Code](https://github.com/OlgaBorodchak/GoPablo_v1) |
 | **Esther Savina** | Psychologist's website in Russian (Vite) | [Preview](https://olgaborodchak.github.io/Psychologist-Esther-Savina-V2/) · [Code](https://github.com/OlgaBorodchak/Psychologist-Esther-Savina-V2) |
 | **ringletdev.ca** | My portfolio: custom design system, GSAP, light/dark theme | [Live](https://ringletdev.ca) · [Code](https://github.com/OlgaBorodchak/ringletdev.ca) |

@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Olga 👋
 
-<!--
-**OlgaBorodchak/OlgaBorodchak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Front-end developer in Toronto. I build fast, accessible websites with **vanilla HTML/CSS/JS, React and Vite**.
 
-Here are some ideas to get you started:
+My path into code started with running my own Shopify store. In 2022 I chose front-end as a career, and I now build sites for clients.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 **Portfolio:** [ringletdev.ca](https://ringletdev.ca) · 💼 [LinkedIn](https://www.linkedin.com/in/olga-borodchak/) · 📄 [Resume](https://ringletdev.ca/olga-resume.pdf)
+
+---
+
+### 🛠 Stack
+
+`HTML` `CSS` `JavaScript` `React` `Vite` `GSAP` `Node.js` `Socket.IO` `Git` `GitHub Pages` `Netlify`
+
+I care about design systems (CSS tokens, `clamp()`-based fluid type), WCAG accessibility and clean, modular CSS.
+
+---
+
+### ✨ Featured work
+
+| Project | What it is | Links |
+|---|---|---|
+| **Sinostar** | Corporate eco-friendly gifting site with GSAP animations | [Live](https://sinostar.at/) · [Code](https://github.com/OlgaBorodchak/sinostar-vite) |
+| **GoPablo** | Renovation company website (Vite, Netlify) | [Preview](https://gopablo-renovation.netlify.app/) · [Code](https://github.com/OlgaBorodchak/GoPablo_v1) |
+| **Esther Savina** | Psychologist's website in Russian (Vite) | [Preview](https://olgaborodchak.github.io/Psychologist-Esther-Savina-V2/) · [Code](https://github.com/OlgaBorodchak/Psychologist-Esther-Savina-V2) |
+| **ringletdev.ca** | My portfolio: custom design system, GSAP, light/dark theme | [Live](https://ringletdev.ca) · [Code](https://github.com/OlgaBorodchak/ringletdev.ca) |
+| **Live chat widget** | Chat for my site: Node + Socket.IO server with a Telegram bot | [Code](https://github.com/OlgaBorodchak/ringletdev-chat) |
+| **Weather App** | Weather by city using the OpenWeather API | [Live](https://olgaborodchak.github.io/weather-app-vite/) · [Code](https://github.com/OlgaBorodchak/weather-app-vite) |
+
+---
+
+### 📈 How I got here
+
+Started in 2022 with small [Frontend Mentor](https://www.frontendmentor.io/) challenges. You can still find them in my repos (tagged `frontend-mentor`). Today I build client sites end to end, from design system to deploy.
+
+📫 Open to **front-end roles** and **freelance projects**: [get in touch](https://ringletdev.ca/#contact)

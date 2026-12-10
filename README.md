@@ -25,7 +25,7 @@ I care about design systems (CSS tokens, `clamp()`-based fluid type), WCAG acces
 | **Esther Savina** | Psychologist's website in Russian (Vite) | [Preview](https://olgaborodchak.github.io/Psychologist-Esther-Savina-V2/) · [Code](https://github.com/OlgaBorodchak/Psychologist-Esther-Savina-V2) |
 | **ringletdev.ca** | My portfolio: custom design system, GSAP, light/dark theme | [Live](https://ringletdev.ca) · [Code](https://github.com/OlgaBorodchak/ringletdev.ca) |
 | **Live chat widget** | Chat for my site: Node + Socket.IO server with a Telegram bot | [Code](https://github.com/OlgaBorodchak/ringletdev-chat) |
-| **Weather App** | Weather by city using the OpenWeather API | [Live](https://olgaborodchak.github.io/weather-app-vite/) · [Code](https://github.com/OlgaBorodchak/weather-app-vite) |
+| **Tip Calculator** | React app: state, validation, live calculation (Frontend Mentor) | [Live](https://olgaborodchak.github.io/tip-calculator-app-react/) · [Code](https://github.com/OlgaBorodchak/tip-calculator-app-react) |
 
 ---
 
